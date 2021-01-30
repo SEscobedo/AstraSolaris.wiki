@@ -4,10 +4,11 @@
 
 [Clone instructions](Clone-instructions)
 
+## Contributing
+
+[First steps](Contributing)
+
 # Developer guide
 
 [Creating objects](Creating-objects)
 
-# Contributing
-
-[First steps](Contributing)
