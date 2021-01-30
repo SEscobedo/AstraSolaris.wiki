@@ -5,7 +5,7 @@ It is assumed that you know a little about node.js and git. Otherwise, [here's s
 
 * Install [Node.js](https://nodejs.org/)
 * Install [Git](https://git-scm.com/)
-* [Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) three.js 
+* [Fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) AstraSolaris
 * Open your OS’s terminal
 * Change into the directory you’d like
 * Clone your forked repo
