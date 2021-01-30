@@ -7,3 +7,7 @@
 # Developer guide
 
 [Creating objects](Creating-objects)
+
+# Contributing
+
+[First steps](Contributing)
