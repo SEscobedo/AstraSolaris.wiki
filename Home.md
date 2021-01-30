@@ -6,7 +6,7 @@
 
 ## Contributing
 
-[First steps](Contributing)
+[First steps](Contribution)
 
 # Developer guide
 
